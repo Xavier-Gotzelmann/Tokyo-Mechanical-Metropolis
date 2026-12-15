@@ -8,7 +8,7 @@
 
 **Blender Cycles** · **1920 × 1080** · **24 fps** · **2,304 frames** · **Original stereo score**
 
-[Explore the shots](#the-route) · [Open in Blender](#open-in-blender) · [Render one frame](#render-one-frame) · [Make the film](#make-the-film) · [Production figures](#production-figures) · [Credits](CREDITS.md)
+[**Original project prompt**](docs/original-prompt.md) · [Explore the shots](#the-route) · [Open in Blender](#open-in-blender) · [Render one frame](#render-one-frame) · [Make the film](#make-the-film) · [Production figures](#production-figures) · [Credits](CREDITS.md)
 
 ## The route
 
