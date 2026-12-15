@@ -1,0 +1,16 @@
+# Windows x64, CPython 3.12
+numpy>=2,<3
+scipy>=1.16,<2
+opencv-python-headless>=4.13,<5
+Pillow>=10
+fonttools>=4.49
+requests>=2.32
+mcp==2.3.0
+nvidia-ml-py>=12
+psutil>=6
+osmium>=4.0
+shapely>=2.1
+soundfile>=0.13
+soxr>=1.0
+pedalboard>=0.9
+pyloudnorm>=0.1.1

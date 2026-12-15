@@ -1,0 +1,21 @@
+# Publish only source and the compact inputs
+/.venv/
+/outputs/
+/work/*
+!/work/Tokyo/
+!/work/sound/
+/work/Tokyo/*
+!/work/Tokyo/Source/
+!/work/Tokyo/Atlas/
+/work/Tokyo/Atlas/*
+!/work/Tokyo/Atlas/*.json.gz
+/work/sound/*
+!/work/sound/tree.json
+!/work/sound/shakuhachi.ogg
+__pycache__/
+*.py[cod]
+*.blend*
+.env*
+*.log
+.DS_Store
+Thumbs.db

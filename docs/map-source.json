@@ -1,0 +1,9 @@
+{
+  "source": "https://download.bbbike.org/osm/bbbike/Tokyo/Tokyo.osm.pbf",
+  "attribution": "\u00a9 OpenStreetMap contributors, via BBBike.org",
+  "licence": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "bytes": 93077050,
+  "retrieved": "2026-12-15T04:55:20.861304+00:00",
+  "sha256": "d42d5bfd2bd957789ed8aee883842f8b8078ec368e302e157c8a8df78c390044",
+  "verified_md5": "2c541fe2f5be704bcb2fae883ffb8cf9"
+}
