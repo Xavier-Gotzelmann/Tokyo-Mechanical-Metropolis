@@ -1,10 +1,10 @@
 # TOKYO — A Mechanical Metropolis
 
+[![Watch TOKYO — A Mechanical Metropolis on YouTube](docs/images/youtube-banner.jpg)][youtube]
+
 **A 96-second film about a city built by a clockmaker.** A red tooth on a brass wheel sets Tokyo Bay in motion. By the time the mechanism winds down, the streets have unfolded, a pagoda has risen one roof at a time, and Tokyo Skytree stands above the city.
 
-[**Download the film · 1080p MP4 · 367 MB**][movie] &nbsp; · &nbsp; [**Open the project · Blender ZIP · 162 MB**][blend] &nbsp; · &nbsp; [Release and checksums][release]
-
-[![The vermilion lattice of Tokyo Tower rising from a miniature city of brass and wood](docs/images/tower.jpg)][release]
+[**Watch on YouTube**][youtube] &nbsp; · &nbsp; [Download MP4 · 367 MB][movie] &nbsp; · &nbsp; [Blender ZIP · 162 MB][blend] &nbsp; · &nbsp; [Release and checksums][release]
 
 **Blender Cycles** · **1920 × 1080** · **24 fps** · **2,304 frames** · **Original stereo score**
 
@@ -35,6 +35,8 @@ The camera changes scale with the machinery. A gear seen close up becomes a subm
 | ![The red index and brass chapter ring](docs/images/clock.jpg) | ![The vermilion gate, folded roofs and lantern at Asakusa](docs/images/temple.jpg) |
 
 ## Open in Blender
+
+![Tokyo Tower rising from a miniature city of brass and wood](docs/images/tower.jpg)
 
 1. Download [Tokyo-Blender.zip][blend] from the release. Extract the entire archive.
 2. Open `work/Tokyo/Scenes/tower.blend` in **Blender 5.2.3 LTS**. Keep the neighboring `Assets` directory in place so Blender can resolve the textures, fonts and studio lighting.
@@ -200,6 +202,7 @@ The checkout omits raw GIS downloads, the database, full instrument library, ren
 
 Created by **[Xavier-Gotzelmann](https://github.com/Xavier-Gotzelmann)** with OpenAI Codex. See [credits and rights](CREDITS.md) for OpenStreetMap and BBBike attribution, typeface licenses, audio sources and terms covering the original work.
 
+[youtube]: https://youtu.be/9H3c9q9AiIs
 [movie]: https://github.com/Xavier-Gotzelmann/Tokyo-Mechanical-Metropolis/releases/download/v1.0.0/Tokyo.mp4
 [blend]: https://github.com/Xavier-Gotzelmann/Tokyo-Mechanical-Metropolis/releases/download/v1.0.0/Tokyo-Blender.zip
 [release]: https://github.com/Xavier-Gotzelmann/Tokyo-Mechanical-Metropolis/releases/tag/v1.0.0
