@@ -258,6 +258,16 @@ If a sequence fails these criteria, revise it rather than rationalizing its shor
 Produce:
 
 - The completed 1080p cinematic video in MP4 format.
+- A high-quality archival video master.
+- The complete editable Blender project.
+- All Python source files.
+- Cached geographical data.
+- Generated assets and textures.
+- A collection of full-resolution cinematic stills.
+- A shot contact sheet.
+- A production README documenting dependencies, architecture and reproduction instructions.
+- A render log and quality-assurance report.
+- Appropriate data and asset attribution.
 
 ## 12. Execution Mandate
 
